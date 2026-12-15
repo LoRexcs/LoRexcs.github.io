@@ -1,11 +1,222 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FORMA — концепт сайта студии детейлинга от VG Studio."><title>FORMA — студия детейлинга</title><link rel="stylesheet" href="../style.css"><script defer src="estimate.js"></script></head><body class="forma">
-<header class="wrap top"><a class="brand forma-brand" href="./">FORMA<span>.</span></a><nav aria-label="Разделы"><a href="#services">Услуги</a><a href="#estimate">Расчёт</a></nav><a class="back" href="../">← Портфолио</a></header>
-<main><section class="autohero"><div class="wrap hero-inner"><p class="eyebrow">Студия детейлинга</p><h1>Кузов.<br>Салон.<br><i>Детали.</i></h1><p class="lede">Полировка, защита кузова и глубокая чистка салона.</p><a class="pill" href="#estimate">Рассчитать стоимость ↘</a></div></section>
-<section id="services" class="wrap service"><p class="eyebrow">Услуги</p><h2>Уход за автомобилем</h2><div class="services">
-<article><span>01</span><h3>Полировка кузова</h3><p>Убираем мелкие следы эксплуатации и возвращаем блеск лаку.</p><strong>от 12 000 ₽</strong><a href="#estimate" data-service="polish">Рассчитать ↘</a></article>
-<article><span>02</span><h3>Керамическая защита</h3><p>Подготавливаем поверхность и наносим защитное покрытие.</p><strong>от 18 000 ₽</strong><a href="#estimate" data-service="coat">Рассчитать ↘</a></article>
-<article><span>03</span><h3>Химчистка салона</h3><p>Очищаем обивку, коврики и труднодоступные места.</p><strong>от 9 000 ₽</strong><a href="#estimate" data-service="clean">Рассчитать ↘</a></article></div></section>
-<section class="estimate" id="estimate"><div class="wrap estimate-inner"><div><p class="eyebrow">Калькулятор</p><h2>Сколько это стоит?</h2><p>Выберите услугу и класс автомобиля. Итог зависит от состояния кузова или салона.</p></div>
-<form><label for="service">Услуга</label><select id="service"><option value="polish">Полировка кузова</option><option value="coat">Керамическая защита</option><option value="clean">Химчистка салона</option></select>
-<label for="class">Класс автомобиля</label><select id="class"><option value="1">Седан / хетчбэк</option><option value="1.25">Кроссовер</option><option value="1.5">Внедорожник / минивэн</option></select><output id="result" aria-live="polite">от 12 000 ₽</output><small>Демо-расчёт. Цены приведены для примера.</small></form></div></section></main>
-<footer class="wrap foot"><span>FORMA · Демо-проект VG Studio</span><a href="../">К портфолио ↗</a></footer></body></html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>FORMA Detailing — студия автомобильного детейлинга</title>
+    <meta
+      name="description"
+      content="Интерактивный демонстрационный сайт детейлинг-студии с 3D-конфигуратором автомобиля, расчётом стоимости услуг и онлайн-записью. Проект VG Studio."
+    />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#080808" />
+    <link rel="canonical" href="https://lorexcs.github.io/forma/" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link
+      rel="preload"
+      as="image"
+      imagesrcset="./studio960.webp 960w, ./studio1900.webp 1860w"
+      fetchpriority="high"
+    />
+    <meta property="og:url" content="https://lorexcs.github.io/forma/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="FORMA Detailing" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      property="og:title"
+      content="FORMA Detailing — студия автомобильного детейлинга"
+    />
+    <meta
+      property="og:description"
+      content="Интерактивный демонстрационный сайт детейлинг-студии с 3D-конфигуратором автомобиля, расчётом стоимости услуг и онлайн-записью. Проект VG Studio."
+    />
+    <meta
+      property="og:image"
+      content="https://lorexcs.github.io/forma/share.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="FORMA · графитовый Porsche 911 в студии"
+    />
+    <meta
+      name="twitter:title"
+      content="FORMA Detailing — студия автомобильного детейлинга"
+    />
+    <meta
+      name="twitter:description"
+      content="Интерактивный демонстрационный сайт детейлинг-студии с 3D-конфигуратором автомобиля, расчётом стоимости услуг и онлайн-записью. Проект VG Studio."
+    />
+    <meta
+      name="twitter:image"
+      content="https://lorexcs.github.io/forma/share.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="FORMA · графитовый Porsche 911 в студии"
+    />
+    <script type="module" crossorigin src="/forma/assets/index-C702PqUw.js"></script>
+    <link rel="stylesheet" crossorigin href="/forma/assets/index-CIKStlGK.css">
+  </head>
+  <body>
+    <a class="skip" href="#catalog">Перейти к услугам</a>
+    <noscript
+      ><style>.opening,.opening section{height:100svh!important}.intro,.actions,header button,.scroll,.skip{display:none!important}.opening article{bottom:14%}</style>
+      <p class="offline">
+        Включите JavaScript для просмотра услуг, расчёта и демо-записи.
+      </p></noscript
+    >
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <path
+          id="mark"
+          fill-rule="evenodd"
+          d="M0 0H170V37H46V65H148L133 101H46V150H0Z M260 -2C319 -2 350 22 350 75S319 152 260 152 170 128 170 75 201 -2 260 -2 M260 36C229 36 217 49 217 75S229 114 260 114 303 101 303 75 291 36 260 36 M365 0H470Q534 0 534 53Q534 89 500 100L543 150H485L449 106H411V150H365Z M411 36V71H467Q487 71 487 53Q487 36 467 36Z M554 150V0H614L662 87L710 0H769V150H724V61L676 150H647L599 61V150Z M780 150L857 0H913L990 150H938L925 123H843L830 150Z M884 37L859 89H909Z"
+        />
+        <linearGradient id="metal" x2="0" y2="1">
+          <stop stop-color="#f4f4f2" />
+          <stop offset="1" stop-color="#727275" />
+        </linearGradient>
+        <clipPath id="body" clipPathUnits="objectBoundingBox">
+          <path
+            transform="scale(.0005376344 .001182033)"
+            d="M185 650 L188 530 Q189 516 200 502 L267 404 Q302 343 361 336 Q456 317 551 324 L625 315 Q616 292 669 278 Q689 272 690 288 L809 202 Q878 156 1114 154 Q1350 152 1477 265 Q1570 263 1648 279 L1644 311 L1540 319 Q1634 328 1666 400 L1700 480 V780 H185Z"
+          />
+        </clipPath>
+        <symbol id="arrow" viewBox="0 0 20 20">
+          <path
+            d="M3 17 17 3M4 3H17V16"
+            stroke="currentColor"
+            stroke-width="1.6"
+            fill="none"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <main id="top">
+      <div class="opening">
+        <section>
+          <div class="camera">
+            <div class="studio">
+              <img
+                width="1860"
+                height="846"
+                src="./studio1900.webp"
+                srcset="./studio960.webp 960w, ./studio1900.webp 1860w"
+                fetchpriority="high"
+                alt="Графитовый Porsche 911 в свете студийных ламп"
+              />
+            </div>
+            <div class="type">
+              <svg
+                aria-hidden="true"
+                viewBox="0 -3 990 156"
+                preserveAspectRatio="none"
+              >
+                <use href="#mark" fill="url(#metal)" />
+              </svg>
+            </div>
+            <div class="studio front" aria-hidden="true">
+              <div class="shell">
+                <div class="shine"></div>
+                <i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="end">
+            <picture
+              ><source
+                type="image/avif"
+                srcset="./macro960.avif 960w, ./macro1900.avif 1672w" />
+              <img
+                width="1672"
+                height="941"
+                decoding="async"
+                src="./macro1900.webp"
+                srcset="./macro960.webp 960w, ./macro1900.webp 1672w"
+                fetchpriority="low"
+                alt="Капли воды на крыле Porsche"
+            /></picture>
+            <h2>Искусство ухода<br />за автомобилем.</h2>
+          </div>
+          <div class="ui">
+            <header>
+              <a href="#top" aria-label="Forma — в начало"
+                ><svg viewBox="0 -3 990 156"><use href="#mark" /></svg
+              ></a>
+              <nav>
+                <button data-end>Услуги</button><button>Наши работы</button
+                ><button>Калькулятор</button><button>О студии</button
+                ><button>Контакты</button>
+              </nav>
+              <button class="pill">
+                Записаться <svg><use href="#arrow" /></svg></button
+              ><button
+                class="menu"
+                aria-label="Открыть меню"
+                aria-controls="mobile"
+                aria-expanded="false"
+              ></button>
+            </header>
+            <article>
+              <div>
+                <small>DETAILING STUDIO</small>
+                <h1>
+                  <span><b>Совершенство</b></span>
+                  <span><b>в каждой детали.</b></span>
+                </h1>
+              </div>
+              <p>
+                Уход за салоном, восстановление<br class="wide" />
+                и защита кузова.
+              </p>
+              <div class="actions">
+                <button class="pill primary">
+                  Рассчитать стоимость <svg><use href="#arrow" /></svg></button
+                ><button class="works">Наши работы</button>
+              </div>
+            </article>
+            <button class="scroll" data-end aria-label="Прокрутить вниз">
+              <svg width="16" height="24" viewBox="0 0 16 24">
+                <path
+                  d="M8 1V22M1 15L8 22L15 15"
+                  stroke="currentColor"
+                  fill="none"
+                />
+              </svg>
+            </button>
+          </div>
+        </section>
+      </div>
+      <div id="catalog" tabindex="-1"></div>
+      <div id="gallery"></div>
+      <div id="result"></div>
+      <div id="calculator"></div>
+      <div id="story"></div>
+      <div id="contacts"></div>
+    </main>
+    <footer id="bottom"></footer>
+    <dialog id="visit" aria-labelledby="visitTitle"></dialog>
+    <dialog id="panel" aria-labelledby="subject"></dialog>
+    <dialog id="zoom" aria-label="Просмотр фотографий"></dialog>
+    <dialog id="mobile" aria-label="Меню">
+      <button class="close" aria-label="Закрыть меню">×</button>
+    </dialog>
+    <dialog id="demo" aria-labelledby="topic">
+      <h3 id="topic"></h3>
+      <div id="information"></div>
+      <button class="pill">Закрыть</button>
+    </dialog>
+    <div class="intro" aria-hidden="true">
+      <svg viewBox="0 -3 990 156"><use href="#mark" /></svg>
+    </div>
+    <div class="cursor"></div>
+  </body>
+</html>

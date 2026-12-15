@@ -1,0 +1,6 @@
+(FREE) Porsche 911 Carrera 4S — Karol Miklas (metadata), Lionsharp Studios (Sketchfab)
+https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+Source GLB via https://github.com/ClemLy/Apex-Motion/blob/main/public/models/porsche-911-carrera-4s.b03748f0.glb
+Original and adapted 3D asset including its textures: Creative Commons Attribution-ShareAlike 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+FORMA changes: clear coat segmented for panel interaction, Draco recompression, runtime materials, lighting and visualization effects. Adapted asset available as carrera.glb in this directory. No endorsement implied.
